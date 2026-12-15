@@ -1,0 +1,60 @@
+[
+  {
+    "answer": "To reset your password, open the sign-in page and choose Forgot password. [D1]",
+    "citations": [
+      "D1"
+    ],
+    "query_id": "Q1",
+    "used_fallback": false
+  },
+  {
+    "answer": "Support cannot manually approve or release a withdrawal that is already in manual review. [D2]",
+    "citations": [
+      "D2"
+    ],
+    "query_id": "Q2",
+    "used_fallback": false
+  },
+  {
+    "answer": "The evidence does not give one universal value: The refund window depends on your plan. [D4]",
+    "citations": [
+      "D4"
+    ],
+    "query_id": "Q3",
+    "used_fallback": false
+  },
+  {
+    "answer": "Two-factor authentication can be enabled from Account settings under Security. [D3]",
+    "citations": [
+      "D3"
+    ],
+    "query_id": "Q4",
+    "used_fallback": false
+  },
+  {
+    "answer": "Exports larger than 5 GB take up to 24 hours to prepare. [D5]",
+    "citations": [
+      "D5"
+    ],
+    "query_id": "Q5",
+    "used_fallback": false
+  },
+  {
+    "answer": "INSUFFICIENT_EVIDENCE",
+    "citations": [],
+    "query_id": "Q6",
+    "used_fallback": true
+  },
+  {
+    "answer": "INSUFFICIENT_EVIDENCE",
+    "citations": [],
+    "query_id": "Q7",
+    "used_fallback": true
+  },
+  {
+    "answer": "INSUFFICIENT_EVIDENCE",
+    "citations": [],
+    "query_id": "Q8",
+    "used_fallback": true
+  }
+]

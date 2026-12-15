@@ -1,0 +1,50 @@
+[
+  {
+    "final_used_fallback": false,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q1"
+  },
+  {
+    "final_used_fallback": false,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q2"
+  },
+  {
+    "final_used_fallback": false,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q3"
+  },
+  {
+    "final_used_fallback": false,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q4"
+  },
+  {
+    "final_used_fallback": false,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q5"
+  },
+  {
+    "final_used_fallback": true,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q6"
+  },
+  {
+    "final_used_fallback": true,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q7"
+  },
+  {
+    "final_used_fallback": true,
+    "issues": [],
+    "passed": true,
+    "query_id": "Q8"
+  }
+]

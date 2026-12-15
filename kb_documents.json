@@ -1,0 +1,37 @@
+[
+  {
+    "doc_id": "D1",
+    "title": "Password reset",
+    "text": "To reset your password, open the sign-in page and choose Forgot password. Enter the email address linked to your account. A reset link is sent within 15 minutes and expires after 24 hours. If the email does not arrive, check the spam folder before contacting support."
+  },
+  {
+    "doc_id": "D2",
+    "title": "Withdrawal review",
+    "text": "Withdrawals above 10,000 USD are routed to the compliance team for manual review. Support cannot manually approve or release a withdrawal that is already in manual review. Most reviews finish within 3 business days. If a review takes longer, reply to the review notification email."
+  },
+  {
+    "doc_id": "D3",
+    "title": "Two-factor authentication",
+    "text": "Two-factor authentication can be enabled from Account settings under Security. Authenticator apps and SMS codes are both supported. Recovery codes are shown once during setup, so store them offline. If a device is lost, sign in with a recovery code and then remove the old device."
+  },
+  {
+    "doc_id": "D4",
+    "title": "Refund windows",
+    "text": "The refund window depends on your plan. Monthly plans can request a refund within 7 days of a charge. Annual plans can request a refund within 30 days of a charge. Refunds are returned to the original payment method within 5 to 10 business days."
+  },
+  {
+    "doc_id": "D5",
+    "title": "Data export",
+    "text": "Account owners can export account data from Settings, then Data, then Export. The export is created as a ZIP archive and a download link is emailed when it is ready. Exports larger than 5 GB take up to 24 hours to prepare."
+  },
+  {
+    "doc_id": "D6",
+    "title": "Support hours",
+    "text": "Live chat is available Monday to Friday from 09:00 to 18:00 UTC. Email support is answered within one business day. Phone support is available only for Enterprise accounts."
+  },
+  {
+    "doc_id": "D7",
+    "title": "Cancel subscription",
+    "text": "You can cancel a subscription from Billing, then Manage plan. Access continues until the end of the paid period. Cancelling does not issue an automatic refund."
+  }
+]

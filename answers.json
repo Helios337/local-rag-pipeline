@@ -1,0 +1,108 @@
+[
+  {
+    "answer": "To reset your password, open the sign-in page and choose Forgot password. [D1]",
+    "citations": [
+      "D1"
+    ],
+    "query_id": "Q1",
+    "question": "How can I reset my password if I forgot it?",
+    "retrieved_doc_ids": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "used_fallback": false
+  },
+  {
+    "answer": "Support cannot manually approve or release a withdrawal that is already in manual review. [D2]",
+    "citations": [
+      "D2"
+    ],
+    "query_id": "Q2",
+    "question": "Can support approve a withdrawal that is in manual review?",
+    "retrieved_doc_ids": [
+      "D2",
+      "D6",
+      "D1"
+    ],
+    "used_fallback": false
+  },
+  {
+    "answer": "The evidence does not give one universal value: The refund window depends on your plan. [D4]",
+    "citations": [
+      "D4"
+    ],
+    "query_id": "Q3",
+    "question": "How many days is the refund window?",
+    "retrieved_doc_ids": [
+      "D4",
+      "D2",
+      "D7"
+    ],
+    "used_fallback": false
+  },
+  {
+    "answer": "Two-factor authentication can be enabled from Account settings under Security. [D3]",
+    "citations": [
+      "D3"
+    ],
+    "query_id": "Q4",
+    "question": "How do I enable two-factor authentication?",
+    "retrieved_doc_ids": [
+      "D3",
+      "D1",
+      "D2"
+    ],
+    "used_fallback": false
+  },
+  {
+    "answer": "Exports larger than 5 GB take up to 24 hours to prepare. [D5]",
+    "citations": [
+      "D5"
+    ],
+    "query_id": "Q5",
+    "question": "How long does a data export take to prepare?",
+    "retrieved_doc_ids": [
+      "D5",
+      "D1",
+      "D2"
+    ],
+    "used_fallback": false
+  },
+  {
+    "answer": "INSUFFICIENT_EVIDENCE",
+    "citations": [],
+    "query_id": "Q6",
+    "question": "What are your support hours on Sunday?",
+    "retrieved_doc_ids": [
+      "D6",
+      "D1",
+      "D5"
+    ],
+    "used_fallback": true
+  },
+  {
+    "answer": "INSUFFICIENT_EVIDENCE",
+    "citations": [],
+    "query_id": "Q7",
+    "question": "Do you offer a student discount?",
+    "retrieved_doc_ids": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "used_fallback": true
+  },
+  {
+    "answer": "INSUFFICIENT_EVIDENCE",
+    "citations": [],
+    "query_id": "Q8",
+    "question": "Can I pay for my subscription with Bitcoin?",
+    "retrieved_doc_ids": [
+      "D7",
+      "D1",
+      "D2"
+    ],
+    "used_fallback": true
+  }
+]
