@@ -4,6 +4,8 @@ A command-line retrieval-augmented generation pipeline for support questions.
 It reads `kb_documents.json` and `queries.json` from the repository root, retrieves the three most relevant local chunks per question, writes an answer that quotes the retrieved evidence with document citations, and falls back to `INSUFFICIENT_EVIDENCE` when the evidence is weak, missing, or ambiguous.
 Everything runs offline with the Python standard library, and every stage writes an inspectable artifact.
 
+Design decisions, contracts, and tradeoffs are documented in [DESIGN.md](DESIGN.md).
+
 ## Requirements
 
 - Python 3.11 or newer.
