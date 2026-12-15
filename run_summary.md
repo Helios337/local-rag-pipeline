@@ -23,8 +23,8 @@ A weak top score means the question shares little wording with the knowledge bas
 | Q3 | D4 | 11.649 | answered |
 | Q4 | D3 | 17.596 | answered |
 | Q5 | D5 | 19.282 | answered |
-| Q6 | D6 | 3.844 | fallback |
+| Q6 | D6 | 6.101 | fallback |
 | Q7 | D1 | 0.000 | fallback |
 | Q8 | D7 | 5.199 | fallback |
 
-Answered from evidence: 5 of 8. Downgraded by the validator: 0. Average top score: 11.877.
+Answered from evidence: 5 of 8. Downgraded by the validator: 0. Average top score: 12.159.

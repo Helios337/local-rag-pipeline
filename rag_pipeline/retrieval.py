@@ -147,27 +147,20 @@ def _score(
     counts = Counter(chunk_tokens)
     distinct_query = list(dict.fromkeys(query_tokens))
     score = 0.0
-    matched: set[str] = set()
     for term in distinct_query:
         term_idf = idf.get(term, 0.0)
         frequency = counts.get(term, 0)
         if frequency:
             score += (1.0 + math.log(frequency)) * term_idf
-            matched.add(term)
             continue
-        if len(term) >= 5:
-            near = next(
-                (
-                    candidate
-                    for candidate in counts
-                    if len(candidate) >= 5 and (candidate.startswith(term) or term.startswith(candidate))
-                ),
-                None,
-            )
-            if near is not None:
-                score += PREFIX_WEIGHT * term_idf
-                matched.add(term)
-    score += TITLE_WEIGHT * sum(idf.get(term, 0.0) for term in matched if term in title_tokens)
+        if len(term) >= 5 and any(
+            len(candidate) >= 5 and (candidate.startswith(term) or term.startswith(candidate))
+            for candidate in counts
+        ):
+            score += PREFIX_WEIGHT * term_idf
+    # Title terms count even when the body never repeats them: the title is the
+    # human summary of what the chunk is about.
+    score += TITLE_WEIGHT * sum(idf.get(term, 0.0) for term in distinct_query if term in title_tokens)
     run = longest_phrase_run(query_tokens, chunk_tokens)
     if run >= 2:
         score += PHRASE_WEIGHT * (run - 1)
