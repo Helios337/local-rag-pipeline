@@ -12,6 +12,20 @@ Design decisions, contracts, and tradeoffs are documented in [DESIGN.md](DESIGN.
 - `pytest` for the test suite only.
 - No network access, API key, model download, or vector database.
 
+## How it works
+
+```mermaid
+flowchart TD
+    docs["kb_documents.json"] --> chunks["Chunks of at most 60 words"]
+    chunks --> search["Lexical search<br/>terms, title, phrase, prefix"]
+    q["queries.json"] --> search
+    search --> answer["Copy one sentence<br/>from the best chunk"]
+    answer --> check{"Validator:<br/>is it grounded?"}
+    check -->|yes| final["final_responses.json"]
+    check -->|no| fallback["INSUFFICIENT_EVIDENCE"]
+    fallback --> final
+```
+
 ## Setup and commands
 
 ```bash
