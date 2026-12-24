@@ -50,6 +50,21 @@ python validate.py path/to/run
 
 `validate.py` also reads `kb_documents.json` and `queries.json`, so it expects them in the run directory it is given.
 
+## Ask one question
+
+```bash
+python main.py --ask "How can I reset my password?"
+```
+
+```text
+To reset your password, open the sign-in page and choose Forgot password. [D1]
+Source: Password reset [D1]
+```
+
+It uses the same search, evidence rules, and validator as a full run, but prints the answer and writes no files.
+Add `--kb path/to/docs.json` to ask your own documents.
+When the documents do not clearly answer the question, it says so and names the closest ones.
+
 ## Inputs
 
 `kb_documents.json` is an array of documents:
@@ -146,3 +161,7 @@ tests/                     unit and end-to-end tests
 - The ambiguity rule compares retrieval scores, not claims, so a genuine conflict between two similarly scored documents is detected only through that score gap.
 - The validator cannot detect a sentence that is supported but irrelevant to the question.
 - `run_summary.md` picks the hardest query as the one with the lowest top retrieval score, which is a heuristic, not a ground-truth difficulty label.
+
+## Licence
+
+[MIT](LICENSE)

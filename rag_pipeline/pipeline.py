@@ -6,8 +6,8 @@ from pathlib import Path
 
 from . import generation, validation
 from .io_utils import load_documents, load_queries, write_json, write_text
-from .models import FALLBACK_ANSWER, Answer, ValidationRecord
-from .retrieval import EVIDENCE_SCORE_THRESHOLD, MAX_RESULTS, build_index, retrieve
+from .models import Answer, Query, RetrievedChunk, ValidationRecord
+from .retrieval import EVIDENCE_SCORE_THRESHOLD, MAX_RESULTS, ChunkIndex, build_index, retrieve
 
 RETRIEVAL_ARTIFACT = "retrieval_results.json"
 ANSWERS_ARTIFACT = "answers.json"
@@ -21,6 +21,19 @@ ARTIFACTS = (
     RESPONSES_ARTIFACT,
     SUMMARY_ARTIFACT,
 )
+
+
+def answer_query(index: ChunkIndex, query: Query) -> tuple[Answer, list[RetrievedChunk], list[str]]:
+    """Retrieve, answer, and validate one question.
+
+    Returns the final answer, the retrieved chunks, and the issues that made the
+    validator reject the first answer. The list is empty when it was accepted.
+    """
+    results = retrieve(index, query)
+    candidate = generation.generate_answer(query, results, index.idf)
+    issues = validation.validate_answer(candidate, results)
+    final = candidate if not issues else validation.downgrade(candidate, issues)
+    return final, results, issues
 
 
 def run_pipeline(
@@ -39,7 +52,7 @@ def run_pipeline(
     report: list[ValidationRecord] = []
 
     for query in queries:
-        results = retrieve(index, query)
+        final, results, issues = answer_query(index, query)
         retrieval_records.append(
             {
                 "query_id": query.query_id,
@@ -47,9 +60,6 @@ def run_pipeline(
                 "results": [result.to_artifact() for result in results],
             }
         )
-        candidate = generation.generate_answer(query, results, index.idf)
-        issues = validation.validate_answer(candidate, results)
-        final = candidate if not issues else validation.downgrade(candidate, issues)
         answers.append(final)
         report.append(
             ValidationRecord(
